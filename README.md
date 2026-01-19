@@ -21,5 +21,3 @@ The Court Management System is a web-based application designed to digitize and 
 - Server-side rendering with Thymeleaf
 - Structured and maintainable backend architecture
 - Responsive and user-friendly interface
-
-## 📂 Project Structure
